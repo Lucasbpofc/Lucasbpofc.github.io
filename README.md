@@ -97,6 +97,46 @@
         </td>
     </tr>
   </table>
+  <tr>
+  <td colspan="2" valign="top">
+
+    <h3>🌡️ Modelagem de Temperaturas Extremas - Zona da Mata/MG</h3>
+
+    <p>
+      Análise espacial e temporal das temperaturas máximas anuais
+      em 312 pontos da Zona da Mata Mineira, abrangendo o período
+      de 1961 a 2025.
+    </p>
+
+    <p>
+      Integração entre Python e R para processamento de dados
+      geoespaciais, investigação de tendências e quebras estruturais,
+      modelagem pela Distribuição Generalizada de Valores Extremos
+      (GEV), seleção de modelos pelo AICc e estimação de níveis
+      de retorno de 5 a 100 anos.
+    </p>
+
+    <p>
+      <strong>Tecnologias:</strong>
+      Python, R, Google Colab, Pandas, NumPy, Xarray,
+      Matplotlib, rpy2 e extRemes.
+    </p>
+
+    <a href="https://github.com/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb"
+       target="_blank">
+      <strong>📊 Visualizar Notebook →</strong>
+    </a>
+
+    <br><br>
+
+    <a href="https://colab.research.google.com/github/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb"
+       target="_blank">
+      <img src="https://colab.research.google.com/assets/colab-badge.svg"
+           alt="Abrir no Google Colab">
+    </a>
+
+  </td>
+</tr>
 </details>
 
 <details>
