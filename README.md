@@ -70,7 +70,7 @@
     <tr>
       <td width="50%" valign="top">
         <h3>Precipitação Máxima - Lavras/MG</h3>
-        <p>Modelagem da precipitação máxima esperada utilizando a Distribuição Generalizada de Valores Extremos (GEV) para estimar períodos de retorno de eventos climáticos.</p>
+        <p>Modelagem da precipitação máxima utilizando a Distribuição Generalizada de Valores Extremos (GEV) para estimação de níveis de retorno de eventos climáticos extremos.</p>
         <p><strong>Tecnologias:</strong> R, GEV, Análise de Dados Climáticos.</p>
         <br>
         <a href="Eventos_extremos.pdf" target="_blank">
@@ -79,64 +79,40 @@
       </td>
       <td width="50%" valign="top">
         <h3>Extremos Climáticos - Viçosa/MG</h3>
-        <p>Análise de precipitação e temperaturas extremas na cidade de Viçosa.</p>
+        <p>Análise de precipitação e temperaturas extremas na cidade de Viçosa, utilizando modelos estatísticos fundamentados na Teoria de Valores Extremos.</p>
         <p><strong>Tecnologias:</strong> R, extRemes, ismev, GEV.</p>
-        <br><br><br>
-        <a href="https://Lucasbpofc.github.io/TESE/VICOSA_MD.html"><strong>Ver Análise Completa &rarr;</strong></a>
+        <br>
+        <a href="https://Lucasbpofc.github.io/TESE/VICOSA_MD.html" target="_blank">
+          <strong>Ver Análise Completa &rarr;</strong>
+        </a>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <h3>Extremos Climáticos - Teófilo Otoni/MG</h3>
-        <p>Análise de frequência de precipitações máximas diárias e estimativa de tempos de retorno utilizando a Distribuição GEV.</p>
+        <p>Análise de frequência de precipitações máximas diárias e estimação de níveis de retorno utilizando a Distribuição Generalizada de Valores Extremos (GEV).</p>
         <p><strong>Tecnologias:</strong> R, extRemes, goftest, TVE.</p>
         <br>
-        <a href="https://Lucasbpofc.github.io/TESE/Teofilo_Otoni.html"><strong>Ver Análise Completa &rarr;</strong></a>
+        <a href="https://Lucasbpofc.github.io/TESE/Teofilo_Otoni.html" target="_blank">
+          <strong>Ver Análise Completa &rarr;</strong>
+        </a>
       </td>
       <td width="50%" valign="top">
-        </td>
+        <h3>Temperaturas Extremas - Zona da Mata/MG</h3>
+        <p>Análise espacial e temporal das temperaturas máximas anuais em 312 pontos da Zona da Mata Mineira, abrangendo o período de 1961 a 2025.</p>
+        <p>Integração entre Python e R para processamento geoespacial, identificação de tendências e quebras estruturais, seleção de modelos GEV pelo AICc e estimação de níveis de retorno de 5 a 100 anos.</p>
+        <p><strong>Tecnologias:</strong> Python, R, Google Colab, Pandas, NumPy, Xarray, Matplotlib, rpy2 e extRemes.</p>
+        <br>
+        <a href="https://github.com/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb" target="_blank">
+          <strong>📊 Visualizar Notebook &rarr;</strong>
+        </a>
+        <br><br>
+        <a href="https://colab.research.google.com/github/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb" target="_blank">
+          <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Abrir no Google Colab">
+        </a>
+      </td>
     </tr>
   </table>
-  <tr>
-  <td colspan="2" valign="top">
-
-    <h3>🌡️ Modelagem de Temperaturas Extremas - Zona da Mata/MG</h3>
-
-    <p>
-      Análise espacial e temporal das temperaturas máximas anuais
-      em 312 pontos da Zona da Mata Mineira, abrangendo o período
-      de 1961 a 2025.
-    </p>
-
-    <p>
-      Integração entre Python e R para processamento de dados
-      geoespaciais, investigação de tendências e quebras estruturais,
-      modelagem pela Distribuição Generalizada de Valores Extremos
-      (GEV), seleção de modelos pelo AICc e estimação de níveis
-      de retorno de 5 a 100 anos.
-    </p>
-
-    <p>
-      <strong>Tecnologias:</strong>
-      Python, R, Google Colab, Pandas, NumPy, Xarray,
-      Matplotlib, rpy2 e extRemes.
-    </p>
-
-    <a href="https://github.com/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb"
-       target="_blank">
-      <strong>📊 Visualizar Notebook →</strong>
-    </a>
-
-    <br><br>
-
-    <a href="https://colab.research.google.com/github/Lucasbpofc/Lucasbpofc.github.io/blob/main/TMAX.ipynb"
-       target="_blank">
-      <img src="https://colab.research.google.com/assets/colab-badge.svg"
-           alt="Abrir no Google Colab">
-    </a>
-
-  </td>
-</tr>
 </details>
 
 <details>
